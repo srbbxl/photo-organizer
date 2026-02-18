@@ -1,0 +1,9 @@
+copy/
+bat_files_for_windows_and_other_shit/
+.gitlab-ci.yml
+.venv/
+destination/
+source/
+.idea/
+__pycache__/
+custom_widget_unused.py
